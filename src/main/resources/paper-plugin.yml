@@ -1,0 +1,9 @@
+name: LoreInvisibility
+version: '${version}'
+
+main: justjabka.LoreInvisibility.LoreInvisibility
+bootstrapper: justjabka.LoreInvisibility.LoreInvisibilityBootstrap
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ JustJabka ]
